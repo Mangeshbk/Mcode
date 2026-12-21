@@ -1,0 +1,9 @@
+:root {
+  --font-display:
+    Space Grotesk, Sora, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji,
+    Segoe UI Symbol, Noto Color Emoji;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace;
+  --font-rounded: Avenir Next, Nunito, ui-rounded, system-ui, sans-serif;
+  --font-serif: Fraunces, Charter, Cambria, serif;
+}
